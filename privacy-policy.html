@@ -180,17 +180,19 @@
         <h1>Privacy Policy</h1>
         <p>
           App: <strong>NapMap — Baby Nap &amp; Day Planner</strong><br />
-          Last updated: <strong>March 17, 2026</strong><br />
-          Effective date: <strong>March 17, 2026</strong>
+          Last updated: <strong>June 13, 2026</strong><br />
+          Effective date: <strong>June 13, 2026</strong>
         </p>
       </header>
 
       <!-- ═══════════════════════════════════════════════ -->
       <div class="highlight-box">
         <p>
-          NapMap does not collect, transmit, or share any personal data. All
-          information you enter stays on your device only and is never sent to
-          any server.
+          Everything you enter in NapMap — your baby's name, date of birth, sex,
+          schedules, sleep history and growth notes — stays on your device and is
+          never transmitted to us. We collect no personal information. The only
+          data that ever leaves your device is anonymous usage analytics, and
+          only if you explicitly opt in. You can turn it off any time in Settings.
         </p>
       </div>
 
@@ -211,23 +213,24 @@
       <!-- 2 ─────────────────────────────────────────── -->
       <h2>2. What Data We Collect</h2>
       <p>
-        <strong>We do not collect any personal data.</strong> NapMap is a fully
-        offline, local-only application. Specifically:
+        <strong>We do not collect any personal information.</strong> NapMap has
+        no user accounts and no backend of its own. Everything you enter stays on
+        your device (see Section 3). The only information that can leave your
+        device is <strong>anonymous, opt-in usage analytics</strong>, described
+        in full in Section 4. Specifically:
       </p>
       <ul>
+        <li>We do not collect your name, email address, or any account information.</li>
         <li>
-          We do not collect names, email addresses, or any account information.
+          We do not collect your baby's name, date of birth, or sex — that stays
+          on your device only and is never transmitted.
         </li>
-        <li>We do not collect location data.</li>
+        <li>We do not collect precise location data.</li>
+        <li>We do not use advertising networks, and we never sell data to anyone.</li>
         <li>
-          We do not use analytics, crash-reporting SDKs, or tracking libraries.
-        </li>
-        <li>
-          We do not use advertising networks or third-party SDKs that collect
-          data.
-        </li>
-        <li>
-          We do not transmit any data to any server — there is no backend.
+          With your explicit consent, we collect anonymous, aggregated usage
+          analytics (which features are used, and how often) to improve the app.
+          This is off unless you opt in, and you can disable it at any time.
         </li>
       </ul>
 
@@ -235,8 +238,9 @@
       <h2>3. Data Stored on Your Device</h2>
       <p>
         NapMap stores the following data locally on your device using the
-        device's standard local storage mechanism. This data never leaves your
-        device.
+        device's standard local storage mechanism. Except for the anonymous
+        install identifier (only when you opt in to analytics — see Section 4),
+        this data never leaves your device.
       </p>
 
       <table>
@@ -244,41 +248,133 @@
           <tr>
             <th>Data</th>
             <th>Purpose</th>
-            <th>Storage</th>
+            <th>Storage key</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>
-              Schedule settings (awake window durations, nap duration, start
-              time)
-            </td>
-            <td>
-              Remembering your preferred schedule configuration between sessions
-            </td>
-            <td>On-device local storage, key <code>scheduleState</code></td>
+            <td>Baby profile — name, date of birth, sex</td>
+            <td>Personalising the app and age-based guidance. Stays on your device; never transmitted.</td>
+            <td><code>babyapp_name</code>, <code>babyDOB</code>, <code>babySex</code></td>
           </tr>
           <tr>
-            <td>Today's generated schedule and block states</td>
-            <td>Displaying the current day's nap/awake timeline</td>
-            <td>On-device local storage, key <code>scheduleState</code></td>
+            <td>Schedule settings &amp; today's generated schedule</td>
+            <td>Remembering your configuration and showing the day's nap/awake timeline</td>
+            <td><code>scheduleState</code></td>
+          </tr>
+          <tr>
+            <td>Sleep history (daily summaries)</td>
+            <td>Showing past days and trends (kept up to ~365 days)</td>
+            <td><code>dailySummaries</code></td>
+          </tr>
+          <tr>
+            <td>Growth entries (weight, height, head circumference)</td>
+            <td>Charting your baby's growth over time</td>
+            <td><code>growthEntries</code></td>
+          </tr>
+          <tr>
+            <td>Notification settings</td>
+            <td>Remembering which reminders you enabled and their timing</td>
+            <td><code>babyapp_notifications</code></td>
           </tr>
           <tr>
             <td>Theme preference (dark / light)</td>
             <td>Remembering your display preference</td>
-            <td>On-device local storage, key <code>babyapp_theme</code></td>
+            <td><code>babyapp_theme</code></td>
+          </tr>
+          <tr>
+            <td>Anonymous install identifier</td>
+            <td>A random ID with no personal meaning, used to group anonymous analytics events by install. Only sent off-device if you opt in to analytics (Section 4).</td>
+            <td><code>napmap_install_id</code></td>
+          </tr>
+          <tr>
+            <td>Analytics consent choice</td>
+            <td>Remembering whether you opted in to or declined analytics</td>
+            <td><code>napmap_analytics_consent</code></td>
           </tr>
         </tbody>
       </table>
 
       <p>
-        This data is automatically cleared each new day. You can clear it at any
-        time by using the Reset option in Settings, or by clearing the app's
-        storage/cache in your device settings.
+        Only the current day's generated schedule resets automatically each new
+        day; your profile, sleep history, growth entries and settings persist on
+        your device until you delete them. You can clear everything at any time
+        using Reset in Settings, or by clearing the app's storage/cache in your
+        device settings.
       </p>
 
       <!-- 4 ─────────────────────────────────────────── -->
-      <h2>4. Device Permissions</h2>
+      <h2>4. Analytics (Opt-In)</h2>
+      <p>
+        To understand which features are useful and to improve NapMap, we use
+        <strong>PostHog</strong>, a product-analytics service, to collect
+        <strong>anonymous</strong> usage data. This is strictly
+        <strong>opt-in</strong>:
+      </p>
+      <ul>
+        <li><strong>Off by default.</strong> Nothing is sent unless you agree.</li>
+        <li>On first launch we ask once whether you'd like to help improve the app. You can decline.</li>
+        <li>
+          You can turn analytics on or off at any time in
+          <strong>Settings → "Share anonymous analytics"</strong>. Turning it off
+          stops collection immediately.
+        </li>
+      </ul>
+
+      <p><strong>What we collect when you opt in:</strong></p>
+      <ul>
+        <li>
+          Anonymous <strong>events</strong> describing in-app actions — for
+          example: opening the app, completing setup, generating or editing a
+          schedule, adding or removing a nap, saving a template, enabling
+          notifications, viewing insights, recording a growth entry, and
+          exporting or importing a backup.
+        </li>
+        <li>
+          A randomly generated <strong>install identifier</strong>
+          (<code>napmap_install_id</code>) used only to group these events by
+          install. It is not linked to your name, email, or any account.
+        </li>
+        <li>
+          Basic <strong>technical context</strong> automatically added by
+          PostHog: app/library version, device type, operating system, and
+          language. PostHog also processes your device's IP address to estimate
+          an approximate (country/region-level) location and to protect against
+          abuse; we do not collect or store your precise location.
+        </li>
+      </ul>
+
+      <p><strong>What we never collect or transmit, even when you opt in:</strong></p>
+      <ul>
+        <li>Your name, email address, or any account credentials.</li>
+        <li>Your baby's name, date of birth, or sex.</li>
+        <li>
+          The specific times, durations, or contents of your schedules, sleep
+          history, or growth measurements — only that an action occurred, never
+          the underlying personal values.
+        </li>
+        <li>
+          We do not record your screen, use heatmaps, autocapture clicks, run
+          surveys, or use the data for advertising.
+        </li>
+      </ul>
+
+      <p>
+        <strong>Where the data goes.</strong> Analytics data is processed by
+        PostHog on servers located in the <strong>European Union</strong>.
+        PostHog acts as our data processor and handles the data only on our
+        instructions. See PostHog's privacy policy at
+        <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">https://posthog.com/privacy</a>.
+      </p>
+      <p>
+        <strong>Legal basis (GDPR).</strong> We process this anonymous analytics
+        data only on the basis of your <strong>consent</strong>, which you may
+        withdraw at any time in Settings with no effect on the app's
+        functionality.
+      </p>
+
+      <!-- 5 ─────────────────────────────────────────── -->
+      <h2>5. Device Permissions</h2>
       <p>NapMap may request the following device permission:</p>
 
       <table>
@@ -307,82 +403,106 @@
         You can revoke permission at any time in your device settings.
       </p>
 
-      <!-- 5 ─────────────────────────────────────────── -->
-      <h2>5. Children's Privacy</h2>
+      <!-- 6 ─────────────────────────────────────────── -->
+      <h2>6. Children's Privacy</h2>
       <p>
         NapMap is designed to help parents and caregivers track nap schedules
-        for infants. The app itself does not collect any personal data from
-        children or from users of any age. We comply with the Children's Online
-        Privacy Protection Act (COPPA) and equivalent regulations. No
-        information about children is collected, stored off-device, or shared.
-      </p>
-
-      <!-- 6 ─────────────────────────────────────────── -->
-      <h2>6. Third-Party Services</h2>
-      <p>
-        NapMap does not integrate any third-party services that collect user
-        data, including but not limited to:
-      </p>
-      <ul>
-        <li>Analytics platforms (e.g., Firebase Analytics, Mixpanel)</li>
-        <li>Advertising networks</li>
-        <li>Crash reporting services (e.g., Sentry, Crashlytics)</li>
-        <li>Social login providers</li>
-      </ul>
-      <p>
-        The only platform-level services involved are the
-        <strong>Google Play Store</strong> (Android) and
-        <strong>Apple App Store</strong> (iOS), which may collect aggregated,
-        anonymized install and crash statistics as part of their standard
-        platform operations. This data is governed by their respective privacy
-        policies and is not controlled by us.
+        for infants. The app does not collect any personal data from children or
+        from users of any age. The information you record about your baby (name,
+        date of birth, sex, schedules, growth) stays on your device and is never
+        transmitted; our opt-in analytics (Section 4) is anonymous and
+        deliberately excludes any information about your child. We comply with
+        the Children's Online Privacy Protection Act (COPPA) and equivalent
+        regulations.
       </p>
 
       <!-- 7 ─────────────────────────────────────────── -->
-      <h2>7. Data Sharing and Disclosure</h2>
+      <h2>7. Third-Party Services</h2>
       <p>
-        We do not sell, trade, rent, or otherwise transfer any data about you to
-        third parties, because we never receive any data from you in the first
-        place. All app data remains on your device under your full control.
+        The only third-party service that may receive data from the app is our
+        analytics processor, and only if you opt in:
+      </p>
+      <ul>
+        <li>
+          <strong>PostHog</strong> (PostHog, Inc.) — anonymous product
+          analytics, processed on EU-based servers, used only when you have
+          opted in (see Section 4). Governed by
+          <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">PostHog's privacy policy</a>.
+        </li>
+      </ul>
+      <p>We do <strong>not</strong> use:</p>
+      <ul>
+        <li>Advertising networks</li>
+        <li>Crash-reporting services (e.g., Sentry, Crashlytics)</li>
+        <li>Social login providers</li>
+      </ul>
+      <p>
+        In addition, the <strong>Google Play Store</strong> (Android) and
+        <strong>Apple App Store</strong> (iOS) may collect aggregated,
+        anonymized install and crash statistics as part of their standard
+        platform operations. That data is governed by their respective privacy
+        policies and is not controlled by us.
       </p>
 
       <!-- 8 ─────────────────────────────────────────── -->
-      <h2>8. Data Security</h2>
+      <h2>8. Data Sharing and Disclosure</h2>
       <p>
-        Because no data is transmitted to or stored on external servers, the
-        attack surface is limited to your own device. We recommend keeping your
+        We do not sell, trade, rent, or share your data with third parties for
+        their own purposes. The only third party that processes any data is
+        PostHog, acting solely as our analytics processor on our instructions and
+        only when you have opted in (Section 4). All other app data remains on
+        your device under your full control.
+      </p>
+
+      <!-- 9 ─────────────────────────────────────────── -->
+      <h2>9. Data Security</h2>
+      <p>
+        Your personal data, and everything about your baby, stays on your device,
+        so its attack surface is limited to the device itself. The only data sent
+        off-device is anonymous analytics (when you opt in), transmitted over
+        encrypted (HTTPS) connections to PostHog. We recommend keeping your
         device operating system and the app updated to benefit from the latest
         security patches.
       </p>
 
-      <!-- 9 ─────────────────────────────────────────── -->
-      <h2>9. Your Rights (GDPR / EU Residents)</h2>
+      <!-- 10 ────────────────────────────────────────── -->
+      <h2>10. Your Rights (GDPR / EU Residents)</h2>
       <p>
         If you are located in the European Economic Area (EEA), you have the
         following rights under the General Data Protection Regulation (GDPR).
-        Given that we hold no personal data about you, most of these rights are
+        Because the data you enter stays on your device and our only off-device
+        processing is anonymous, opt-in analytics, most of these rights are
         satisfied by design:
       </p>
       <ul>
         <li>
-          <strong>Right of access</strong> — All data is stored locally on your
-          device and visible within the app.
+          <strong>Right to withdraw consent</strong> — Analytics is processed
+          only with your consent. You can withdraw it at any time in
+          Settings → "Share anonymous analytics", which stops collection
+          immediately.
         </li>
         <li>
-          <strong>Right to rectification</strong> — You can edit schedule
-          settings directly in the app.
+          <strong>Right of access</strong> — Your personal data is stored locally
+          on your device and visible within the app.
         </li>
         <li>
-          <strong>Right to erasure</strong> — Use Reset in Settings, or clear
-          app data from your device settings.
+          <strong>Right to rectification</strong> — You can edit your profile and
+          schedule directly in the app.
         </li>
         <li>
-          <strong>Right to data portability</strong> — Not applicable; no data
-          is held by us.
+          <strong>Right to erasure</strong> — Use Reset in Settings or clear app
+          data from your device settings. To request deletion of the anonymous
+          analytics associated with your installation, contact us (Section 13)
+          and we will arrange erasure with PostHog.
         </li>
         <li>
-          <strong>Right to object / restrict processing</strong> — Not
-          applicable; no processing occurs on our end.
+          <strong>Right to object / restrict processing</strong> — Decline or
+          disable analytics at any time; no other processing occurs on our end.
+        </li>
+        <li>
+          <strong>Right to data portability</strong> — The data you enter never
+          leaves your device; you can also export it via Backup &amp; Restore in
+          the app.
         </li>
       </ul>
       <p>
@@ -392,17 +512,25 @@
         >.
       </p>
 
-      <!-- 10 ────────────────────────────────────────── -->
-      <h2>10. Data Retention</h2>
+      <!-- 11 ────────────────────────────────────────── -->
+      <h2>11. Data Retention</h2>
       <p>
-        All locally stored data is automatically cleared each new calendar day
-        as part of the app's normal operation. You can also clear it manually at
-        any time via Settings → Reset, or by clearing app data in your device
-        settings. We do not retain any data on our end.
+        On-device data is retained on your device until you remove it: the
+        current day's schedule resets each new day, while your profile, sleep
+        history (up to ~365 days), growth entries and settings persist until you
+        clear them via Settings → Reset or by clearing app data in your device
+        settings.
+      </p>
+      <p>
+        If you opt in to analytics, anonymous event data is retained by PostHog
+        according to our project's retention configuration and PostHog's
+        policies. You can stop further collection any time by disabling analytics
+        in Settings, and request erasure of existing analytics data by contacting
+        us (Section 13).
       </p>
 
-      <!-- 11 ────────────────────────────────────────── -->
-      <h2>11. Changes to This Policy</h2>
+      <!-- 12 ────────────────────────────────────────── -->
+      <h2>12. Changes to This Policy</h2>
       <p>
         We may update this Privacy Policy from time to time. Any changes will be
         reflected by an updated "Last updated" date at the top of this page. If
@@ -410,8 +538,8 @@
         store listing. We encourage you to review this page periodically.
       </p>
 
-      <!-- 12 ────────────────────────────────────────── -->
-      <h2>12. Contact Us</h2>
+      <!-- 13 ────────────────────────────────────────── -->
+      <h2>13. Contact Us</h2>
       <p>
         If you have any questions or concerns about this Privacy Policy or the
         app's data practices, please contact:
