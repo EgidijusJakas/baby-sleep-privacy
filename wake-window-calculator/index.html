@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wake Window Calculator by Age (0–24 Months) — NapMap</title>
+    <meta
+      name="description"
+      content="Free wake window calculator. Enter your baby's date of birth and today's wake-up time to see nap times and bedtime. Includes a wake windows by age table."
+    />
+    <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+    <link rel="canonical" href="https://napmap.site/wake-window-calculator/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NapMap" />
+    <meta property="og:title" content="Wake Window Calculator by Age" />
+    <meta
+      property="og:description"
+      content="Enter your baby's date of birth and today's wake-up time to see nap times and bedtime."
+    />
+    <meta property="og:url" content="https://napmap.site/wake-window-calculator/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #0f172a;
+        --card: #1a202c;
+        --night: #1e293b;
+        --border: #2d3748;
+        --amber: #f59e0b;
+        --indigo: #6366f1;
+        --green: #10b981;
+        --cream: #fdf5e6;
+        --primary: #f1f5f9;
+        --muted: #a0aec0;
+        --dim: #64748b;
+        color-scheme: dark;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 76px;
+      }
+
+      body {
+        font-family: "Figtree", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--primary);
+        overflow-x: hidden;
+        line-height: 1.6;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--amber);
+        outline-offset: 3px;
+        border-radius: 4px;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
+      .container {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+
+      /* ─── NAV ─────────────────────────────────────── */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      nav .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .nav-logo-text {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.02em;
+      }
+      .nav-link {
+        font-size: 0.875rem;
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.15s;
+      }
+      .nav-link:hover,
+      .nav-link[aria-current] {
+        color: var(--cream);
+      }
+
+      /* ─── CALCULATOR ──────────────────────────────── */
+      section {
+        padding: 5rem 0;
+      }
+      .top {
+        padding: 116px 0 5rem;
+      }
+      .page-title {
+        font-size: clamp(2.2rem, 5vw, 3.4rem);
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -0.03em;
+        color: var(--cream);
+        margin-bottom: 1rem;
+      }
+      .page-sub {
+        font-size: 1.1rem;
+        color: var(--muted);
+        max-width: 560px;
+        line-height: 1.65;
+      }
+      .calc {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: 1.25rem;
+        align-items: start;
+        margin-top: 2.5rem;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 1.75rem;
+      }
+      .field {
+        margin-bottom: 1.25rem;
+      }
+      .field label {
+        display: block;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--cream);
+        margin-bottom: 0.4rem;
+      }
+      .field input {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        min-height: 50px;
+        padding: 0.6rem 0.9rem;
+        font: inherit;
+        font-size: 1.05rem;
+        color: var(--primary);
+        background: var(--bg);
+        border: 1px solid var(--dim);
+        border-radius: 12px;
+        -webkit-appearance: none;
+        appearance: none;
+      }
+      .field input[aria-invalid="true"] {
+        border-color: #fca5a5;
+      }
+      .error {
+        font-size: 0.9rem;
+        color: #fca5a5;
+        margin-top: 0.4rem;
+      }
+      .btn {
+        width: 100%;
+        min-height: 50px;
+        font: inherit;
+        font-weight: 700;
+        color: var(--bg);
+        background: var(--amber);
+        border: 0;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: background 0.15s, transform 0.1s;
+      }
+      .btn:hover {
+        background: #fbbf24;
+      }
+      .btn:active {
+        transform: scale(0.98);
+      }
+      .small {
+        font-size: 0.875rem;
+        color: var(--muted);
+      }
+      .calc-form .small {
+        margin-top: 1rem;
+      }
+      .result-title {
+        font-size: 1.35rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+        color: var(--cream);
+      }
+      .result-headline {
+        font-size: 1.05rem;
+        font-weight: 600;
+        margin-top: 0.25rem;
+      }
+      .note {
+        font-size: 0.9rem;
+        color: #fbbf24;
+        margin-top: 0.75rem;
+      }
+
+      .plan {
+        list-style: none;
+        position: relative;
+        margin: 1.25rem 0;
+      }
+      .plan::before {
+        content: "";
+        position: absolute;
+        top: 18px;
+        bottom: 18px;
+        left: 17px;
+        width: 2px;
+        background: var(--border);
+      }
+      .plan li {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.3rem 0;
+      }
+      .plan-icon {
+        width: 36px;
+        height: 36px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #33291f;
+        color: var(--amber);
+      }
+      .nap .plan-icon {
+        background: #26294b;
+        color: #a5b4fc;
+      }
+      .bedtime .plan-icon {
+        background: var(--indigo);
+        color: #fff;
+      }
+      .plan-body {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0 1rem;
+        padding: 0.45rem 0.9rem;
+        border-radius: 12px;
+      }
+      .nap .plan-body,
+      .bedtime .plan-body {
+        background: rgba(99, 102, 241, 0.12);
+      }
+      .plan-name {
+        font-weight: 600;
+        color: var(--cream);
+      }
+      .plan-length {
+        font-weight: 400;
+        font-size: 0.875rem;
+        color: var(--muted);
+        margin-left: 0.25rem;
+        display: inline-block;
+      }
+      .plan-time {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* ─── APP ─────────────────────────────────────── */
+      .app-banner {
+        background: linear-gradient(
+          135deg,
+          rgba(16, 185, 129, 0.07) 0%,
+          rgba(99, 102, 241, 0.07) 100%
+        );
+        border: 1px solid rgba(16, 185, 129, 0.2);
+        border-radius: 24px;
+        padding: 2rem 2.25rem;
+        margin-top: 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+      }
+      .app-title {
+        font-size: 1.35rem;
+        font-weight: 800;
+        color: var(--cream);
+        margin-bottom: 0.4rem;
+        letter-spacing: -0.02em;
+      }
+      .app-desc {
+        color: var(--muted);
+        font-size: 0.95rem;
+        max-width: 580px;
+      }
+      .btn-store {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        gap: 10px;
+        padding: 11px 22px;
+        width: 200px;
+        justify-content: center;
+        border-radius: 12px;
+        background: var(--night);
+        border: 1px solid var(--border);
+        text-decoration: none;
+        transition: background 0.15s, border-color 0.15s, transform 0.1s;
+      }
+      .btn-store:hover {
+        background: #253047;
+        border-color: var(--dim);
+      }
+      .btn-store:active {
+        transform: scale(0.98);
+      }
+      .btn-store-label {
+        display: flex;
+        flex-direction: column;
+      }
+      .btn-store-sub {
+        font-size: 0.68rem;
+        font-weight: 500;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      .btn-store-name {
+        font-size: 0.93rem;
+        font-weight: 700;
+        color: var(--cream);
+        line-height: 1.1;
+      }
+
+      /* ─── TEXT ────────────────────────────────────── */
+      .band {
+        background: var(--night);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+      .section-title {
+        font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+        font-weight: 800;
+        line-height: 1.2;
+        letter-spacing: -0.03em;
+        color: var(--cream);
+        margin-bottom: 1rem;
+      }
+      .prose {
+        max-width: 680px;
+      }
+      .prose p,
+      .prose li {
+        color: #cbd5e1;
+        margin-bottom: 0.9rem;
+      }
+      .prose ol {
+        padding-left: 1.3rem;
+      }
+      .prose h2:not(:first-child) {
+        margin-top: 3rem;
+      }
+      .prose h3 {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--cream);
+        margin: 1.75rem 0 0.35rem;
+      }
+      .prose a {
+        color: #fbbf24;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.75rem 0 1.25rem;
+        text-align: left;
+      }
+      th,
+      td {
+        padding: 0.85rem 1rem 0.85rem 0;
+        border-bottom: 1px solid #3b4a61;
+        vertical-align: top;
+      }
+      thead th {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--muted);
+        vertical-align: bottom;
+      }
+      tbody th {
+        font-weight: 700;
+        color: var(--cream);
+      }
+      tbody th span {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 400;
+        color: var(--muted);
+      }
+
+      /* ─── FOOTER ──────────────────────────────────── */
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 2.5rem 0;
+      }
+      footer .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+      }
+      .footer-name {
+        font-size: 0.9rem;
+        font-weight: 700;
+        color: var(--cream);
+      }
+      .footer-links {
+        display: flex;
+        gap: 1.5rem;
+      }
+      .footer-link {
+        font-size: 0.85rem;
+        color: var(--muted);
+        text-decoration: none;
+        transition: color 0.15s;
+      }
+      .footer-link:hover {
+        color: var(--cream);
+      }
+      .footer-copy {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      /* ─── RESPONSIVE ──────────────────────────────── */
+      @media (max-width: 768px) {
+        section {
+          padding: 3.5rem 0;
+        }
+        .top {
+          padding: 92px 0 3.5rem;
+        }
+        .calc {
+          grid-template-columns: minmax(0, 1fr);
+          margin-top: 1.75rem;
+        }
+        .app-banner {
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 1.75rem;
+          gap: 1.5rem;
+        }
+        footer .inner {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 1.25rem;
+        }
+        .footer-links {
+          flex-wrap: wrap;
+          gap: 1rem;
+        }
+      }
+      @media (max-width: 480px) {
+        .card {
+          padding: 1.25rem;
+        }
+        .plan-body {
+          flex-direction: column;
+          padding: 0.45rem 0.7rem;
+        }
+        .plan-name {
+          font-size: 0.95rem;
+        }
+        .plan-length {
+          margin-left: 0;
+        }
+        .plan-time {
+          font-size: 0.95rem;
+        }
+        table {
+          font-size: 0.875rem;
+        }
+        th,
+        td {
+          padding-right: 0.6rem;
+        }
+        thead th,
+        tbody th span {
+          font-size: 0.8rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+    <noscript><style>.calc { display: none; }</style></noscript>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What if my baby is tired before the wake window ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start the nap. The plan is a guide, and your baby's cues come first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does bedtime change when I change the wake-up time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The plan counts forward from the time your baby woke up. If the day starts 30 minutes later, every nap and bedtime move 30 minutes later too."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this work for newborns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only as a rough guide. Newborn sleep is irregular, and naps can be much shorter or longer than shown. Feed and settle your baby when they need it, whatever the plan says."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "My baby was born early. Which date should I use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The calculator counts from the date you enter. Ask your doctor, midwife or health visitor whether to go by the birth date or the due date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my baby's date of birth saved?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The calculation runs in your browser. The date is not sent anywhere, and it is not saved on this page."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- ── NAV ─────────────────────────────────────── -->
+    <nav aria-label="Main">
+      <div class="inner">
+        <a href="/" class="nav-logo">
+          <img
+            src="data:image/png;base64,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"
+            alt=""
+            width="32"
+            height="32"
+            style="border-radius: 8px"
+          />
+          <span class="nav-logo-text">NapMap</span>
+        </a>
+        <a href="/wake-window-calculator/" class="nav-link" aria-current="page">Wake window calculator</a>
+      </div>
+    </nav>
+
+    <main>
+      <!-- ── CALCULATOR ────────────────────────────── -->
+      <section class="top">
+        <div class="container">
+          <h1 class="page-title">Wake window calculator</h1>
+          <p class="page-sub">
+            Enter your baby's date of birth and when they woke up today. You
+            get a plan with nap times and bedtime.
+          </p>
+          <noscript>
+            <p class="note">
+              The calculator needs JavaScript. You can still use the
+              <a href="#by-age" style="color: inherit">wake windows by age table</a>
+              below.
+            </p>
+          </noscript>
+
+          <div class="calc">
+            <!-- Inputs have no name attribute, so the date can never end up in a URL. -->
+            <form class="card calc-form" id="calc-form" novalidate autocomplete="off">
+              <div class="field">
+                <label for="dob">Baby's date of birth</label>
+                <input type="date" id="dob" required aria-describedby="dob-error" />
+                <p class="error" id="dob-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="wake">Woke up today at</label>
+                <input type="time" id="wake" value="07:00" required aria-describedby="wake-error" />
+                <p class="error" id="wake-error" hidden></p>
+              </div>
+              <button type="submit" class="btn">Show today's plan</button>
+              <p class="small">
+                The date stays on your device. This page does not send or save it.
+              </p>
+            </form>
+
+            <div class="card">
+              <h2 class="result-title">Today's plan</h2>
+              <p class="small" id="empty">
+                Your plan will show here once you add a date of birth.
+              </p>
+              <div id="result" hidden>
+                <p class="result-headline" id="headline"></p>
+                <p class="small" id="age"></p>
+                <p class="note" id="newborn-note" hidden>
+                  Newborn schedules are approximate. Follow your baby's hunger
+                  and sleep cues.
+                </p>
+                <p class="note" id="midnight-note" hidden>
+                  This plan runs to midnight or later. After a late start, you
+                  can skip the last nap or start bedtime earlier.
+                </p>
+                <ol class="plan" id="plan"></ol>
+                <p class="small">
+                  These are typical times for this age, not medical advice. If
+                  your baby seems tired sooner, go by your baby.
+                </p>
+              </div>
+              <p class="sr-only" role="status" id="status"></p>
+            </div>
+          </div>
+
+          <div class="app-banner">
+            <div>
+              <h2 class="app-title">Keep the plan on your phone</h2>
+              <p class="app-desc">
+                The NapMap app uses the same nap plans by age. It counts down
+                to the next nap or wake-up. When a nap runs short or long,
+                change the time and the rest of the day moves with it.
+              </p>
+            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.napmap.app&hl=en&gl=US" class="btn-store" target="_blank" rel="noopener noreferrer">
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3.18 23.76a2.33 2.33 0 0 0 .55.24c.2.05.42.07.64.04L4.6 24 13.89 14.7 4.37.5C4.08.56 3.82.7 3.6.9a2.3 2.3 0 0 0-.42 2.84v17.18a2.3 2.3 0 0 0 0 2.84zM16 17.55 5.66 23.33l.3-.1 10.04-5.68zm5.19-7.87C21.72 10 22 10.5 22 11s-.28 1-.81 1.32L18.5 14l-3.5-3 3.5-3 2.69 1.68zM5.66.67 16 6.45 13.89 8.57l-8.55-7.8.3-.1z"
+                  fill="currentColor"
+                  style="color: #a0aec0"
+                />
+              </svg>
+              <span class="btn-store-label">
+                <span class="btn-store-sub">Get it on</span>
+                <span class="btn-store-name">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── TABLE ─────────────────────────────────── -->
+      <section class="band" id="by-age">
+        <div class="container">
+          <h2 class="section-title">Wake windows by age</h2>
+          <p class="page-sub">
+            The calculator uses these values. They are typical starting points,
+            and many babies need a little more or less.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Age</th>
+                <th scope="col">Wake windows</th>
+                <th scope="col">Naps</th>
+                <th scope="col">Total nap time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">0–3 weeks <span>newborn</span></th>
+                <td>45 to 55&nbsp;min</td>
+                <td>7</td>
+                <td>7&nbsp;hr</td>
+              </tr>
+              <tr>
+                <th scope="row">4–11 weeks <span>from about 1 month</span></th>
+                <td>1&nbsp;hr&nbsp;5&nbsp;min to 1&nbsp;hr&nbsp;20&nbsp;min</td>
+                <td>5</td>
+                <td>4&nbsp;hr&nbsp;15&nbsp;min</td>
+              </tr>
+              <tr>
+                <th scope="row">12–19 weeks <span>from about 3 months</span></th>
+                <td>1&nbsp;hr&nbsp;20&nbsp;min to 1&nbsp;hr&nbsp;50&nbsp;min</td>
+                <td>4</td>
+                <td>3&nbsp;hr&nbsp;45&nbsp;min</td>
+              </tr>
+              <tr>
+                <th scope="row">20–34 weeks <span>from about 4½ months</span></th>
+                <td>2&nbsp;hr to 2&nbsp;hr&nbsp;35&nbsp;min</td>
+                <td>3</td>
+                <td>2&nbsp;hr&nbsp;55&nbsp;min</td>
+              </tr>
+              <tr>
+                <th scope="row">35–47 weeks <span>from about 8 months</span></th>
+                <td>2&nbsp;hr&nbsp;45&nbsp;min to 3&nbsp;hr&nbsp;20&nbsp;min</td>
+                <td>2</td>
+                <td>2&nbsp;hr&nbsp;40&nbsp;min</td>
+              </tr>
+              <tr>
+                <th scope="row">48–65 weeks <span>from about 11 months</span></th>
+                <td>3&nbsp;hr&nbsp;5&nbsp;min to 3&nbsp;hr&nbsp;35&nbsp;min</td>
+                <td>2</td>
+                <td>2&nbsp;hr&nbsp;25&nbsp;min</td>
+              </tr>
+              <tr>
+                <th scope="row">66 weeks to 2 years <span>from about 15 months</span></th>
+                <td>5&nbsp;hr</td>
+                <td>1</td>
+                <td>2&nbsp;hr</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="small">
+            Weeks are full weeks since birth. Where a range is shown, the first
+            wake window of the day is the shortest. For babies under 12 weeks,
+            treat every number as approximate.
+          </p>
+        </div>
+      </section>
+
+      <!-- ── EXPLANATION AND FAQ ───────────────────── -->
+      <section>
+        <div class="container prose">
+          <h2 class="section-title">What is a wake window?</h2>
+          <p>
+            A wake window is the time your baby is awake between one sleep and
+            the next. It starts when your baby wakes up and ends when they fall
+            asleep again. Feeding, playing and settling down all count.
+          </p>
+          <p>
+            Wake windows get longer as babies grow. That is why older babies
+            take fewer naps.
+          </p>
+
+          <h2 class="section-title">How to use your plan</h2>
+          <ol>
+            <li>Enter the time your baby really woke up today.</li>
+            <li>Start settling your baby shortly before each nap time.</li>
+            <li>
+              Watch your baby as well as the clock. Yawning, rubbing eyes and
+              fussing can mean it is time to sleep.
+            </li>
+            <li>
+              If a nap ends early or late, count the next wake window from the
+              time your baby woke up.
+            </li>
+          </ol>
+          <p>
+            If you are worried about your baby's sleep, feeding or growth, talk
+            to your doctor, midwife or health visitor.
+          </p>
+
+          <h2 class="section-title">Common questions</h2>
+          <h3>What if my baby is tired before the wake window ends?</h3>
+          <p>
+            Start the nap. The plan is a guide, and your baby's cues come first.
+          </p>
+          <h3>Why does bedtime change when I change the wake-up time?</h3>
+          <p>
+            The plan counts forward from the time your baby woke up. If the day starts 30 minutes later, every nap and bedtime move 30 minutes later too.
+          </p>
+          <h3>Does this work for newborns?</h3>
+          <p>
+            Only as a rough guide. Newborn sleep is irregular, and naps can be much shorter or longer than shown. Feed and settle your baby when they need it, whatever the plan says.
+          </p>
+          <h3>My baby was born early. Which date should I use?</h3>
+          <p>
+            The calculator counts from the date you enter. Ask your doctor, midwife or health visitor whether to go by the birth date or the due date.
+          </p>
+          <h3>Is my baby's date of birth saved?</h3>
+          <p>
+            No. The calculation runs in your browser. The date is not sent anywhere, and it is not saved on this page.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ── FOOTER ──────────────────────────────────── -->
+    <footer>
+      <div class="inner">
+        <a href="/" class="footer-logo">
+          <img
+            src="data:image/png;base64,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"
+            alt=""
+            width="24"
+            height="24"
+            style="border-radius: 6px"
+          />
+          <span class="footer-name">NapMap</span>
+        </a>
+        <div class="footer-links">
+          <a href="/#features" class="footer-link">Features</a>
+          <a href="/#how" class="footer-link">How it works</a>
+          <a href="/privacy-policy" class="footer-link">Privacy Policy</a>
+        </div>
+        <span class="footer-copy">© 2026 NapMap. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        // Same values as AGE_SLEEP_PROFILES and getBracketFromDOB in the app
+        // (client/src/constants/sleepProfiles.ts). If they change there, update
+        // this list and the "Wake windows by age" table above.
+        // beforeWeek: first full week that is too old for the plan.
+        // naps: [minutes awake before the nap, nap minutes].
+        // lastWindow: minutes awake between the last nap and bedtime.
+        var PLANS = [
+          { beforeWeek: 4, newborn: true, naps: [[45, 90], [50, 70], [50, 70], [55, 60], [55, 50], [55, 45], [55, 35]], lastWindow: 55 },
+          { beforeWeek: 12, newborn: true, naps: [[65, 50], [70, 75], [75, 55], [80, 40], [80, 35]], lastWindow: 80 },
+          { beforeWeek: 20, naps: [[80, 45], [100, 100], [110, 45], [110, 35]], lastWindow: 100 },
+          { beforeWeek: 35, naps: [[120, 45], [145, 95], [155, 35]], lastWindow: 140 },
+          { beforeWeek: 48, naps: [[165, 75], [200, 85]], lastWindow: 190 },
+          { beforeWeek: 66, naps: [[185, 70], [215, 75]], lastWindow: 195 },
+          { beforeWeek: Infinity, naps: [[300, 120]], lastWindow: 300 },
+        ];
+        var MAX_AGE_YEARS = 2;
+        var WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+        var SUN =
+          '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
+        var MOON = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+
+        function $(id) {
+          return document.getElementById(id);
+        }
+        var dobInput = $("dob");
+        var wakeInput = $("wake");
+        var statusTimer;
+
+        // new Date("YYYY-MM-DD") would be UTC and could shift the day.
+        function parseLocalDate(value) {
+          var p = value.split("-").map(Number);
+          var date = new Date(p[0], p[1] - 1, p[2]);
+          date.setFullYear(p[0]); // years 0–99 would otherwise become 19xx
+          return date;
+        }
+
+        function dobProblem() {
+          if (dobInput.validity.badInput) return "Enter a full, valid date.";
+          if (!dobInput.value) return "Enter your baby's date of birth.";
+          var dob = parseLocalDate(dobInput.value);
+          var now = new Date();
+          var oldest = new Date(now.getFullYear() - MAX_AGE_YEARS, now.getMonth(), now.getDate());
+          if (dob > now) return "This date is in the future. Enter a date up to today.";
+          if (dob < oldest) return "This calculator only covers babies up to 2 years old. Check the date.";
+          return "";
+        }
+
+        function wakeProblem() {
+          return wakeInput.value ? "" : "Enter the time your baby woke up today.";
+        }
+
+        function showProblem(input, message) {
+          var box = $(input.id + "-error");
+          box.textContent = message;
+          box.hidden = !message;
+          if (message) input.setAttribute("aria-invalid", "true");
+          else input.removeAttribute("aria-invalid");
+        }
+
+        function formatLength(minutes) {
+          var h = Math.floor(minutes / 60);
+          var m = minutes % 60;
+          return [h ? h + " hr" : "", m ? m + " min" : ""].filter(Boolean).join(" ");
+        }
+
+        function buildPlan(dob, wakeTime) {
+          var weeks = Math.floor((Date.now() - dob.getTime()) / WEEK_MS);
+          var plan = PLANS.find(function (p) {
+            return weeks < p.beforeWeek;
+          });
+          var hm = wakeTime.split(":").map(Number);
+          var at = new Date();
+          at.setHours(hm[0], hm[1], 0, 0);
+          var day = at.toDateString();
+          var rows = [];
+
+          function add(type, name, minutes) {
+            var start = at;
+            at = new Date(at.getTime() + minutes * 60000);
+            rows.push({ type: type, name: name, minutes: minutes, start: start, end: at });
+          }
+          plan.naps.forEach(function (nap, i) {
+            add("awake", "Wake window " + (i + 1), nap[0]);
+            add("nap", "Nap " + (i + 1), nap[1]);
+          });
+          add("awake", "Wake window " + (plan.naps.length + 1), plan.lastWindow);
+          rows.push({ type: "bedtime", name: "Bedtime", start: at });
+
+          return {
+            weeks: weeks,
+            newborn: !!plan.newborn,
+            napCount: plan.naps.length,
+            rows: rows,
+            bedtime: at,
+            pastMidnight: at.toDateString() !== day,
+          };
+        }
+
+        function formatTime(date) {
+          return date.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+        }
+
+        function renderRow(row) {
+          var li = document.createElement("li");
+          li.className = row.type;
+          li.innerHTML =
+            '<span class="plan-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+            (row.type === "awake" ? SUN : MOON) +
+            '</svg></span><span class="plan-body"><span class="plan-name"></span> <span class="plan-time"></span></span>';
+          li.querySelector(".plan-name").textContent = row.name;
+          if (row.end) {
+            var length = document.createElement("span");
+            length.className = "plan-length";
+            length.textContent = formatLength(row.minutes);
+            li.querySelector(".plan-name").append(" ", length);
+          }
+          li.querySelector(".plan-time").textContent =
+            formatTime(row.start) + (row.end ? " – " + formatTime(row.end) : "");
+          return li;
+        }
+
+        function announce(message) {
+          clearTimeout(statusTimer);
+          statusTimer = setTimeout(function () {
+            $("status").textContent = message;
+          }, 500);
+        }
+
+        // Shows the plan if both answers are usable, otherwise hides the old one.
+        function update() {
+          var ok = !dobProblem() && !wakeProblem();
+          $("result").hidden = !ok;
+          $("empty").hidden = ok;
+          if (!ok) {
+            announce("");
+            return;
+          }
+          showProblem(dobInput, "");
+          showProblem(wakeInput, "");
+
+          var plan = buildPlan(parseLocalDate(dobInput.value), wakeInput.value);
+          var headline =
+            plan.napCount + (plan.napCount === 1 ? " nap" : " naps") +
+            ", bedtime around " + formatTime(plan.bedtime);
+          $("headline").textContent = headline;
+          $("age").textContent =
+            "Your baby is " +
+            (plan.weeks < 1 ? "less than 1 week" : plan.weeks + (plan.weeks === 1 ? " week" : " weeks")) +
+            " old.";
+          $("newborn-note").hidden = !plan.newborn;
+          $("midnight-note").hidden = !plan.pastMidnight;
+          $("plan").replaceChildren.apply($("plan"), plan.rows.map(renderRow));
+          announce("Plan updated: " + headline + ".");
+        }
+
+        dobInput.addEventListener("input", update);
+        wakeInput.addEventListener("input", update);
+
+        // Wait until the parent leaves a field before pointing out a problem,
+        // because a half-typed year looks like a very old date.
+        dobInput.addEventListener("blur", function () {
+          if (dobInput.value || dobInput.validity.badInput) showProblem(dobInput, dobProblem());
+        });
+        wakeInput.addEventListener("blur", function () {
+          showProblem(wakeInput, wakeProblem());
+        });
+
+        $("calc-form").addEventListener("submit", function (event) {
+          event.preventDefault();
+          showProblem(dobInput, dobProblem());
+          showProblem(wakeInput, wakeProblem());
+          update();
+          var firstBad = document.querySelector("#calc-form [aria-invalid]");
+          if (firstBad) firstBad.focus();
+          else $("result").parentNode.scrollIntoView({ block: "nearest" });
+        });
+
+        // The page may stay open overnight.
+        document.addEventListener("visibilitychange", function () {
+          if (!document.hidden) update();
+        });
+        update();
+      })();
+    </script>
+  </body>
+</html>
