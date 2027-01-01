@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://napmap.site/</loc></url>
   <url><loc>https://napmap.site/wake-window-calculator/</loc></url>
+  <url><loc>https://napmap.site/wake-windows/3-4-months/</loc></url>
+  <url><loc>https://napmap.site/wake-windows/5-7-months/</loc></url>
+  <url><loc>https://napmap.site/wake-windows/8-10-months/</loc></url>
   <url><loc>https://napmap.site/privacy-policy</loc></url>
   <url><loc>https://napmap.site/terms</loc></url>
 </urlset>

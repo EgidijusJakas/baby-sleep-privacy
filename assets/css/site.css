@@ -340,6 +340,20 @@ tbody th span { display: block; color: var(--ink-soft); font-weight: 400; font-s
   .band th, .band td { padding-right: 0.6rem; }
 }
 
+/* ── Wake windows by age pages ──────────────────────────── */
+.facts { display: grid; gap: 1rem; }
+.facts dt { font-size: 0.9375rem; color: var(--ink-soft); }
+.facts dd { margin: 0; font-size: 1.1875rem; font-weight: 600; line-height: 1.4; }
+.calc-form a.button { text-align: center; }
+.sample { margin-top: 1.5rem; }
+.app-banner-end { margin: 0 0 var(--gap-section); }
+.teaser-ages { margin-top: 0.75rem; }
+@media (max-width: 30rem) {
+  .band .times { font-size: 0.875rem; }
+  .band .times th, .band .times td { padding-right: 0.35rem; }
+  .band .times thead th { font-size: 0.8125rem; }
+}
+
 /* ── Reading pages: explanations, privacy, terms ────────── */
 .prose { max-width: 44rem; padding: var(--gap-section) 0; }
 .prose h2 { font-size: clamp(1.5rem, 2.6vw, 1.875rem); }
@@ -385,4 +399,10 @@ tbody th span { display: block; color: var(--ink-soft); font-weight: 400; font-s
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+@media (max-width: 22rem) {
+  .site-header .logo { gap: 0.4rem; font-size: 1.125rem; }
+  .site-header .logo img { width: 1.75rem; }
+  .site-header .wrap { gap: 0.4rem; }
+  .site-header .button, .menu summary { padding: 0.5rem 0.65rem; font-size: 0.875rem; }
 }
