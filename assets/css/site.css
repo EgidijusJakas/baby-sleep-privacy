@@ -160,6 +160,46 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .menu nav a { display: block; padding: 0.75rem 0; }
 .menu nav a + a { border-top: 1px solid var(--line); }
+.menu nav p { margin: 0; padding: 0.75rem 0 0.25rem; border-top: 1px solid var(--line); }
+.menu nav a.sub { padding: 0.65rem 0 0.65rem 0.875rem; }
+.menu nav p + a.sub, .menu nav a.sub + a.sub { border-top: 0; }
+.drop p, .menu nav p { font-size: 0.9375rem; color: var(--ink-soft); }
+.drop { position: relative; }
+.drop summary { padding: 0.5rem 0; font-weight: 500; list-style: none; cursor: pointer; white-space: nowrap; }
+.drop summary::-webkit-details-marker { display: none; }
+.drop summary:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.drop summary::after {
+  content: ""; display: inline-block; width: 0.45em; height: 0.45em; margin-left: 0.5em;
+  border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-0.2em) rotate(45deg);
+}
+.drop[open] summary::after { transform: translateY(0.1em) rotate(225deg); }
+.drop > div {
+  position: absolute; left: -1.25rem; top: calc(100% + 0.5rem); z-index: 5;
+  width: 19rem; padding: 1rem 1.25rem 0.5rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.drop p { margin: 0 0 0.5rem; }
+.drop a { display: flex; justify-content: space-between; border-top: 1px solid var(--line); }
+.site-nav .drop a { padding: 0.7rem 0; font-weight: 600; }
+.drop a span { color: var(--ink-soft); font-weight: 400; }
+.site-nav .drop .all { color: var(--link); }
+
+/* ── Breadcrumb and age switcher ────────────────────────── */
+.crumbs {
+  display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin: 0 0 1.25rem; padding: 0;
+  list-style: none; font-size: 0.9375rem; color: var(--ink-soft);
+}
+.crumbs li + li::before { content: "/"; margin-right: 0.5rem; }
+.switch { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.switch a {
+  display: block; padding: 0.6rem 1rem; border: 1px solid var(--field-line); border-radius: var(--pill);
+  color: var(--ink); font-size: 0.9375rem; font-weight: 600; text-decoration: none;
+}
+.switch a:hover { border-color: var(--ink); text-decoration: underline; }
+.switch a[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.guides h2 { margin-top: 3rem; }
+.guides .button { margin-top: 1.25rem; }
 
 /* ── Day timeline ───────────────────────────────────────── */
 /* Each block's size follows its length in minutes (--m). */
@@ -407,7 +447,7 @@ tbody th span { display: block; color: var(--ink-soft); font-weight: 400; font-s
   .site-footer .legal { grid-column: 1 / -1; }
 }
 
-@media (max-width: 54rem) {
+@media (max-width: 62rem) {
   .site-nav { display: none; }
   .menu { display: block; }
   .site-header .wrap { gap: 0.6rem; min-height: 4.5rem; }
