@@ -253,6 +253,24 @@ a:hover { text-decoration-thickness: 2px; }
 .teaser .wrap { display: grid; gap: 1.5rem 4rem; }
 .teaser .button { margin-top: 1.5rem; }
 
+.ages { padding-bottom: var(--gap-section); }
+.ages .lead { max-width: 38rem; margin-top: 1rem; }
+.age-list {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1rem;
+  margin: 2rem 0 1.5rem; padding: 0; list-style: none;
+}
+.age-list a {
+  display: grid; gap: 0.25rem; height: 100%; padding: 1.5rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  color: var(--ink); text-decoration: none;
+}
+.age-list a:hover { border-color: var(--link); }
+.age-list a:hover .age-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.age-name { font: 600 1.375rem/1.25 var(--display); color: var(--link); }
+.age-day { display: flex; gap: 2px; height: 1rem; margin: 0.75rem 0; }
+.age-day i { flex: var(--m) 1 0; border-radius: var(--pill); background: var(--awake); }
+.age-day i:nth-child(even) { background: var(--nap); }
+
 .faq { padding-bottom: var(--gap-section); }
 .faq .wrap { display: grid; gap: 1.5rem 4rem; }
 .faq details { border-top: 1px solid var(--line); }
@@ -347,7 +365,6 @@ tbody th span { display: block; color: var(--ink-soft); font-weight: 400; font-s
 .calc-form a.button { text-align: center; }
 .sample { margin-top: 1.5rem; }
 .app-banner-end { margin: 0 0 var(--gap-section); }
-.teaser-ages { margin-top: 0.75rem; }
 @media (max-width: 30rem) {
   .band .times { font-size: 0.875rem; }
   .band .times th, .band .times td { padding-right: 0.35rem; }
